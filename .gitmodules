@@ -1,0 +1,9 @@
+[submodule "modules/auth-module"]
+	path = modules/auth-module
+	url = https://github.com/MuhammadWaleed2001/auth-module.git
+	branch = main
+
+[submodule "modules/payment-module"]
+	path = modules/payment-module
+	url = https://github.com/MuhammadWaleed2001/payment-module.git
+	branch = main
